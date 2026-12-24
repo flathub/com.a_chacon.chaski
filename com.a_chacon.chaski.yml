@@ -24,8 +24,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/a-chacon/chaski-app.git
-        tag: app-v0.11.0
-        commit: c078a137c55e9fdc946733edd8712c9b963d95aa
+        tag: app-v0.12.0
+        commit: 57936f632a444050b6986cd7b1241821c66ec2d6
         x-checker-data:
           type: git
           tag-pattern: ^app-v([\d.]+)$
